@@ -1,0 +1,7 @@
+<mvc:View controllerName="com.sapui5.project2.project2.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+    </App>
+</mvc:View>
